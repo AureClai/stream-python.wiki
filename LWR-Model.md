@@ -11,8 +11,9 @@
 
 ## The three scales of representation
 
-The Lighthill-Whitham-Richards (LWR) [[1]](#1)[[2]](#2)
 ![3 scales](https://github.com/AureClai/stream-python/blob/master/img/3_scales.PNG)
+
+The Lighthill-Whitham-Richards (LWR) [[1]](#1)[[2]](#2) is a traffic model inspired by the fluid dynamics. It consists in an equation of conservation and a Fundamental Diagram. It can be expressed in the three scale of representations.
 
 ## Microscopic scale
 
@@ -46,8 +47,10 @@ The equation of conservation links the partial derivatives of the headway _h_ an
 
 <a id="1">[1]</a> Lighthill, M. J., and Whitham, G. B. On Kinematic Waves. II. A Theory of Traffic Flow on Long Crowded Roads. Proceedings of the Royal Society A : Mathematical, Physical and Engineering Sciences 229, 1178 (may 1955), 317–345.
 
-<a id="1">[2]</a> Richards, P. I. Shock Waves on the Highway. Operations Research 4, 1 (feb 1956), 42–51.
+<a id="2">[2]</a> Richards, P. I. Shock Waves on the Highway. Operations Research 4, 1 (feb 1956), 42–51.
 
 ## Contributions
 
 Has contributed to this page :
+
+- Aurélien CLAIRAIS - Cerema - aurelien.clairais@cerema.fr
