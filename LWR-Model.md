@@ -1,0 +1,18 @@
+# LWR Model
+
+## Content
+- [Lagrangian-Time scale](#lagrangian-time-scale)
+- [Lagrangian-Space scale](#lagrangian-space-scale)
+
+## Lagrangian-Time scale
+
+In this scale, the LWR model aims to estimate the trajectories of the vehicles along the network: ![X(n,t)](https://render.githubusercontent.com/render/math?math=X(n%2Ct)). We define the speed of a vehicle as the partial derivative of the position with respect to the time ![v=\partial_{t}x](https://render.githubusercontent.com/render/math?math=v%3D%5Cpartial_%7Bt%7Dx) and the spacing as the length between a vehicle and the one directly in front ![s=-\partial_{n}x](https://render.githubusercontent.com/render/math?math=s%3D-%5Cpartial_%7Bn%7Dx). The equation of conservation is based on a property of second order derivatives of function of two variables. It links the partial derivatives of the space and speed as :
+
+![\partial_{n}v + \partial_{t}s = 0](https://render.githubusercontent.com/render/math?math=%5Cpartial_%7Bn%7Dv%20%2B%20%5Cpartial_%7Bt%7Ds%20%3D%200)
+
+## Lagrangian-Space scale
+
+The equation of conservation links the partial derivatives of the headway _h_ and the pace :
+
+![\partial_{n}p-\partial_{x}h =0](https://render.githubusercontent.com/render/math?math=%5Cpartial_%7Bn%7Dp-%5Cpartial_%7Bx%7Dh%20%3D0)
+
