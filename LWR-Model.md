@@ -1,6 +1,4 @@
-# LWR Model
-
-## Content
+## Contents
 
 - [The three scales of representation](#the-three-scale-oif-representation)
 - [Macroscopic scale](#macroscopic-scale)
