@@ -2,9 +2,14 @@
 
 ## Content
 
+- [The three scales of representation](#the-three-scale-oif-representation)
 - [Lagrangian-Time scale](#lagrangian-time-scale)
 - [Eulerian scale](#eulerian-scale)
 - [Lagrangian-Space scale](#lagrangian-space-scale)
+
+## The three scales of representation
+
+![3 scales](https://github.com/AureClai/stream-python/blob/master/img/3_scales.PNG)
 
 ## Lagrangian-Time scale
 
