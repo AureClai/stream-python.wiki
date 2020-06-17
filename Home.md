@@ -4,13 +4,11 @@
 
 <h1 align="center">Mesoscopic event-based open-source traffic simulator</h1>
 
-## Table of Contents
+- ### Stream basics
 
-- Stream basics
+  - #### [LWR Model](https://github.com/AureClai/stream-python/wiki/LWR-Model)
+  - #### [Pros and Cons](https://github.com/AureClai/stream-python/wiki/Pros-and-Cons)
 
-  - [LWR Model](https://github.com/AureClai/stream-python/wiki/LWR-Model)
-  - [Pros and Cons](https://github.com/AureClai/stream-python/wiki/Pros-and-Cons)
+- ### Using Stream
 
-- Using Stream
-
-- Developping Stream
+- ### Developping Stream
