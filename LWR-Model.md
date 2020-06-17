@@ -3,12 +3,15 @@
 ## Content
 
 - [The three scales of representation](#the-three-scale-oif-representation)
-- [Microscopic scale](#lagrangian-time-scale)
-- [Mesoscopic scale](#eulerian-scale)
-- [Macroscopic scale](#lagrangian-space-scale)
+- [Microscopic scale](#microscopic-scale)
+- [Macroscopic scale](#mesoscopic-scale)
+- [Mesoscopic scale](#macroscopic-scale)
+- [References](#references)
+- [Contributions](#contributions)
 
 ## The three scales of representation
 
+The Lighthill-Whitham-Richards (LWR) [[1]](#1)[[2]](#2)
 ![3 scales](https://github.com/AureClai/stream-python/blob/master/img/3_scales.PNG)
 
 ## Microscopic scale
@@ -38,3 +41,13 @@ The equation of conservation links the partial derivatives of the headway _h_ an
 ![\partial_{n}p-\partial_{x}h =0](https://render.githubusercontent.com/render/math?math=%5Cpartial_%7Bn%7Dp-%5Cpartial_%7Bx%7Dh%20%3D0)
 
 ![meso fd](https://github.com/AureClai/stream-python/blob/master/img/fd_ls.png)
+
+## References
+
+<a id="1">[1]</a> Lighthill, M. J., and Whitham, G. B. On Kinematic Waves. II. A Theory of Traffic Flow on Long Crowded Roads. Proceedings of the Royal Society A : Mathematical, Physical and Engineering Sciences 229, 1178 (may 1955), 317–345.
+
+<a id="1">[2]</a> Richards, P. I. Shock Waves on the Highway. Operations Research 4, 1 (feb 1956), 42–51.
+
+## Contributions
+
+Has contributed to this page :
