@@ -3,9 +3,9 @@
 ## Content
 
 - [The three scales of representation](#the-three-scale-oif-representation)
-- [Macroscopic scale](#mesoscopic-scale)
+- [Macroscopic scale](#macroscopic-scale)
 - [Microscopic scale](#microscopic-scale)
-- [Mesoscopic scale](#macroscopic-scale)
+- [Mesoscopic scale](#mesoscopic-scale)
 - [References](#references)
 - [Contributions](#contributions)
 
