@@ -11,6 +11,8 @@
 
 ## The three scales of representation
 
+[NOT FINISHED]
+
 ![3 scales](https://github.com/AureClai/stream-python/blob/master/img/3_scales.PNG)
 
 The Lighthill-Whitham-Richards (LWR) [[1]](#1)[[2]](#2) is a traffic model inspired by the fluid dynamics. It consists in an equation of conservation and a Fundamental Diagram. It can be expressed in the three scale of representations, each aiming to estimate a variable with respect to the 2 remaining.
