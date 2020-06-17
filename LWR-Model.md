@@ -14,6 +14,8 @@ In this scale, the LWR model aims to estimate the trajectories of the vehicles a
 
 ## Eulerian scale
 
+![\partial_{t}k+\partial_{x}q=0](https://render.githubusercontent.com/render/math?math=%5Cpartial_%7Bt%7Dk%2B%5Cpartial_%7Bx%7Dq%3D0)
+
 ## Lagrangian-Space scale
 
 The equation of conservation links the partial derivatives of the headway _h_ and the pace :
