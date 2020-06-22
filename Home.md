@@ -7,9 +7,11 @@
 - ### Stream basics
 
   - #### [LWR Model](https://github.com/AureClai/stream-python/wiki/LWR-Model)
+  - #### [Mesoscopic Resolution](https://github.com/AureClai/stream-python/wiki/Mesoscopic-Resolution)
   - #### [Pros and Cons](https://github.com/AureClai/stream-python/wiki/Pros-and-Cons)
 
 - ### Using Stream
+
   - #### [Inputs](https://github.com/AureClai/stream-python/wiki/Inputs)
 
 - ### Developping Stream
