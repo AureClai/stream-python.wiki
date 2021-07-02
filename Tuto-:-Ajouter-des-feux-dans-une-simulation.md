@@ -17,4 +17,10 @@ Simulation['Signals'][i] = {
     }
 }
 
+## Lancement
+
+```shell
+python -m stream fichier_out.npy
+```
+
 np.save('fichier_out.npy', allow_pickle=True)
