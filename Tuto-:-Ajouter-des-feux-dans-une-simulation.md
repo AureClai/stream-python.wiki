@@ -19,7 +19,7 @@ Simulation['Signals'][i] = {
 
 ## Lancement
 
-```shell
+```bash
 python -m stream fichier_out.npy
 ```
 
