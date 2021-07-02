@@ -17,10 +17,12 @@ Simulation['Signals'][i] = {
     }
 }
 
+np.save('fichier_out.npy', allow_pickle=True)
+```
+
 ## Lancement
 
 ```bash
 python -m stream fichier_out.npy
 ```
 
-np.save('fichier_out.npy', allow_pickle=True)
