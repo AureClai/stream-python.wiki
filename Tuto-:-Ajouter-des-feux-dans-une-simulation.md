@@ -16,3 +16,5 @@ Simulation['Signals'][i] = {
 
     }
 }
+
+np.save('fichier_out.npy', allow_pickle=True)
